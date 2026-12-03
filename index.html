@@ -1,0 +1,97 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>영원히</title><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-title" content="영원히"><meta name="apple-mobile-web-app-capable" content="yes">
+<style>
+:root{--bg:#f3effc;--card:#fff;--ink:#332a52;--soft:#756c96;--rose:#6c4fb8;--line:#ded5f3}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Segoe UI",Tahoma,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px}
+h1{font-size:2.2rem;margin:0;color:var(--rose);text-align:center}
+.sub{text-align:center;color:var(--soft);margin:4px 0 20px}
+.box,article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:14px}
+#lock{max-width:360px;margin:12vh auto}
+input,textarea,select,button{font:inherit;color:inherit;width:100%;padding:10px 12px;margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+button{background:var(--rose);color:#fff;border:0;cursor:pointer}
+button.alt{background:var(--tint);color:var(--rose)}
+nav,.row{display:flex;gap:8px;flex-wrap:wrap}nav button,.row>*{flex:1;min-width:90px}
+nav{margin-bottom:14px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+article{margin:0;min-width:0;overflow-wrap:anywhere}article img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:12px}
+article h3{margin:8px 0 0}small{color:var(--soft)}
+article button{width:auto;padding:2px 12px;font-size:.85rem}
+.count{text-align:center;font-size:1.1rem}.count b{display:block;font-size:2.6rem;color:var(--rose)}
+#err{color:#b00020}
+.art{display:block;width:100%;max-width:360px;margin:0 auto 4px}
+.deco{text-align:center;font-size:1.6rem;letter-spacing:.6em;margin:0}
+.count label{display:block}
+nav button{flex:1 1 30%}
+</style></head><body><main>
+<section id="lock" class="box"><svg class="art" viewBox="0 0 360 120" aria-hidden="true"><path d="M20 90Q100 20 180 66T340 40" fill="none" style="stroke:var(--b)" stroke-width="2" stroke-dasharray="4 6"/><g fill="none" stroke="#e8ae3c" stroke-width="5"><circle cx="165" cy="76" r="26"/><circle cx="196" cy="76" r="26"/></g><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--a)" transform="translate(180 32) rotate(0) scale(1.7)"/><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--b)" transform="translate(96 42) rotate(-20) scale(0.8)"/><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--c)" transform="translate(268 80) rotate(18) scale(0.9)"/><g transform="translate(36 88)" style="fill:var(--a)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(324 42)" style="fill:var(--c)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(70 100)" style="fill:var(--b)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(300 94)" style="fill:var(--b)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g></svg><p class="deco"></p><h1 lang="ko">영원히</h1><p class="sub" id="hint"></p>
+<form id="lf"><input id="pw" type="password" placeholder="الباسورد" required minlength="6"><input id="pw2" type="password" placeholder="اكتبي الباسورد تاني"><button>افتح</button></form><p id="err"></p>
+<label><small>معاكي نسخة من حبيبك؟ اكتبي الباسورد واختاريها</small><input id="imp0" type="file"></label></section>
+<section id="app" hidden><svg class="art" viewBox="0 0 360 120" aria-hidden="true"><path d="M20 90Q100 20 180 66T340 40" fill="none" style="stroke:var(--b)" stroke-width="2" stroke-dasharray="4 6"/><g fill="none" stroke="#e8ae3c" stroke-width="5"><circle cx="165" cy="76" r="26"/><circle cx="196" cy="76" r="26"/></g><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--a)" transform="translate(180 32) rotate(0) scale(1.7)"/><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--b)" transform="translate(96 42) rotate(-20) scale(0.8)"/><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--c)" transform="translate(268 80) rotate(18) scale(0.9)"/><g transform="translate(36 88)" style="fill:var(--a)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(324 42)" style="fill:var(--c)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(70 100)" style="fill:var(--b)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><g transform="translate(300 94)" style="fill:var(--b)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g></svg><p class="deco"></p><h1 lang="ko">영원히</h1><p class="sub">لحد ما نتجوز، وبعدها كمان</p>
+<div class="box count"><span id="cnt"></span><label><small>ميعاد الفرح</small><input id="wed" type="date"></label></div>
+<label class="box" style="display:block"><small>ثيم التطبيق</small><select id="th"></select></label><nav><button data-t="memory">ذكرياتنا</button><button data-t="date">تواريخنا</button><button data-t="like">حاجات عجبتنا</button><button data-t="wh">أمنياتها</button><button data-t="wm">أمنياته</button><button data-t="wb">أمنياتنا</button></nav>
+<form id="add" class="box"><input id="t" placeholder="العنوان" required><input id="d" type="date"><textarea id="n" rows="3" placeholder="احكي..."></textarea><input id="f" type="file" accept="image/*"><button>إضافة</button></form>
+<div id="grid"></div>
+<div class="box" style="margin-top:20px"><div class="row"><button id="exp" class="alt">حفظ نسخة مقفولة</button><button id="out">اقفل دلوقتي</button></div><label><small>دمج نسخة من الطرف التاني</small><input id="imp" type="file"></label></div><svg class="art" viewBox="0 0 360 60" aria-hidden="true"><g transform="translate(110 30)" style="fill:var(--c)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g><path d="M0 8C-14-2-12-16-4-14Q0-13 0-8Q0-13 4-14C12-16 14-2 0 8Z" style="fill:var(--a)" transform="translate(180 34) rotate(0) scale(1.3)"/><g transform="translate(250 30)" style="fill:var(--b)"><ellipse cy="-9" rx="6" ry="9" transform="rotate(0)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(72)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(144)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(216)"/><ellipse cy="-9" rx="6" ry="9" transform="rotate(288)"/><circle r="5" fill="#ffd36e"/></g></svg>
+</section></main>
+<script>
+// months: name, motif, bg, card, ink, soft, main, line, tint, a, b, c
+const M=[
+['يناير','❄️⛄❄️','#eef5fb','#fff','#1f3350','#5d7391','#2f66a8','#d3e3f2','#deecfa','#7fb2e5','#a9c8ee','#c9dcf5'],
+['فبراير','💘🌹💘','#fdeef1','#fff','#481823','#915e6a','#b4203f','#f4d2d9','#fbdde3','#ee5d7a','#f59bb0','#ffc2cc'],
+['مارس','🌷🦋🌷','#f3effc','#fff','#332a52','#756c96','#6c4fb8','#ded5f3','#ffe3d6','#f4849a','#b49be8','#ffbf9f'],
+['أبريل','🌸🐣🌸','#fff2f6','#fff','#4a2436','#8f6378','#b83d75','#f6d6e3','#e3f4e6','#f593bb','#9fd8ae','#ffd3a8'],
+['مايو','🌼🐝🌼','#fffaE6','#fff','#453710','#7d6d3c','#8a6a00','#f1e5b4','#fff0bd','#f6b93b','#a8cf6f','#ffd866'],
+['يونيو','🍓🍉🍓','#fff0ee','#fff','#4a1f1c','#8d605b','#c0392f','#f5d3ce','#e2f3dc','#f26b5e','#86c779','#ffb3a7'],
+['يوليو','🌊🐚☀️','#e9f8f8','#fff','#0f3c42','#4c767b','#08747f','#c6e8e9','#fff0d2','#ff9f80','#5cc6cf','#ffd27a'],
+['أغسطس','🌻🍋🌻','#fff5e8','#fff','#4a2c0c','#866a48','#a85500','#f3dfc2','#ffe8c2','#ff9d3b','#ffd24a','#f7b267'],
+['سبتمبر','🌿☕🌿','#f1f4ea','#fffdf7','#2c381f','#667255','#566b2f','#dbe2cb','#f1e6d0','#c98b6b','#9cb577','#e0c18f'],
+['أكتوبر','🍂🍁🍂','#faf0e8','#fffaf6','#43220f','#83634f','#994313','#ecd8c9','#f8e1cc','#d9662b','#c99a3d','#e89a6b'],
+['نوفمبر','🌧️🧸🌧️','#f4edea','#fffbfa','#3b2623','#7b6460','#7d4a42','#e4d6d1','#eedfda','#b9776a','#a99bb5','#d8a99a'],
+['ديسمبر','🌙✨🌙','#14182e','#1f2542','#f3efff','#b4b0d4','#7a5fd0','#353c66','#e9e3ff','#f2c14e','#9d8cf0','#f48fb1']];
+const V=['bg','card','ink','soft','rose','line','tint','a','b','c'];
+function theme(v){const m=M[v==='auto'?new Date().getMonth():+v]||M[new Date().getMonth()];V.forEach((k,i)=>document.documentElement.style.setProperty('--'+k,m[i+2]));document.documentElement.style.colorScheme=m===M[11]?'dark':'light';document.querySelectorAll('.deco').forEach(e=>e.textContent=m[1])}
+let pick='auto';try{pick=localStorage.getItem('theme')||'auto'}catch(e){}
+const sel=document.getElementById('th');[['auto','تلقائي حسب الشهر الحالي'],...M.map((m,i)=>[i,m[0]+' '+m[1]])].forEach(([v,t])=>sel.add(new Option(t,v)));
+sel.value=pick;theme(pick);sel.onchange=()=>{theme(sel.value);try{localStorage.setItem('theme',sel.value)}catch(e){}};
+const $=id=>document.getElementById(id),enc=new TextEncoder();
+let db,key,salt,data,tab='memory',timer,saved;
+const idb=(mode,fn)=>new Promise((ok,no)=>{const tx=db.transaction('s',mode),r=fn(tx.objectStore('s'));tx.oncomplete=()=>ok(r.result);tx.onerror=tx.onabort=()=>no(tx.error)});
+const derive=async(p,s)=>crypto.subtle.deriveKey({name:'PBKDF2',salt:s,iterations:600000,hash:'SHA-256'},await crypto.subtle.importKey('raw',enc.encode(p),'PBKDF2',false,['deriveKey']),{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+const seal=async()=>{const iv=crypto.getRandomValues(new Uint8Array(12));return{salt,iv,ct:await crypto.subtle.encrypt({name:'AES-GCM',iv},key,enc.encode(JSON.stringify(data)))}};
+const open_=async(v,k)=>JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:v.iv},k,v.ct)));
+const save=async()=>{try{const v=await seal();await idb('readwrite',s=>s.put(v,'v'))}catch(e){alert('الحفظ فشل، المساحة ممكن تكون خلصت')}};
+const b64=b=>{let s='';new Uint8Array(b).forEach(c=>s+=String.fromCharCode(c));return btoa(s)},un=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const readFile=async f=>{const j=JSON.parse(await f.text());return{salt:un(j.salt),iv:un(j.iv),ct:un(j.ct)}};
+function merge(o){for(const i of o.items){const m=data.items.find(x=>x.id===i.id);if(!m)data.items.push(i);else if(i.del)Object.assign(m,i);else if(!m.del&&(i.u||0)>(m.u||0))Object.assign(m,i)}if(o.wed&&!data.wed)data.wed=o.wed}
+function show(){$('lock').hidden=true;$('app').hidden=false;$('wed').value=data.wed||'';render();idle()}
+function render(){
+ if(data.wed){const n=Math.ceil((new Date(data.wed+'T00:00')-Date.now())/864e5);$('cnt').innerHTML=n>0?'فاضل على فرحنا<b>'+n+' يوم</b>':'<b>مبروك علينا</b>'}else $('cnt').textContent='حددوا ميعاد الفرح والعداد يبدأ';
+ document.querySelectorAll('nav button').forEach(b=>b.className=b.dataset.t===tab?'':'alt');
+ const g=$('grid');g.textContent='';
+ const list=data.items.filter(i=>i.type===tab&&!i.del).sort((a,b)=>(b.d||'').localeCompare(a.d||''));
+ if(!list.length)g.textContent='لسه مفيش حاجة هنا. ضيفوا أول واحدة.';
+ for(const i of list){const a=document.createElement('article'),add=(tag,txt)=>{const e=document.createElement(tag);e.textContent=txt;a.append(e);return e};
+  if(i.img)add('img','').src=i.img;add('h3',i.t);add('small',i.d);add('p',i.n);
+  if(tab[0]==='w'){if(i.done)a.style.opacity=.65;const w=add('button',i.done?'اتحققت ✓':'لسه، علّمي لما تتحقق');w.style.marginInlineEnd='8px';w.onclick=()=>{i.done=!i.done;i.u=Date.now();save();render()}}
+  const x=add('button','مسح');x.className='alt';x.onclick=()=>{if(!confirm('تمسحيها؟'))return;Object.assign(i,{del:true,img:'',n:'',t:''});save();render()};g.append(a)}
+}
+const shrink=async f=>{const b=await createImageBitmap(f),r=Math.min(1,1400/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=b.width*r;c.height=b.height*r;c.getContext('2d').drawImage(b,0,0,c.width,c.height);return c.toDataURL('image/jpeg',.82)};
+$('lf').onsubmit=async e=>{e.preventDefault();$('err').textContent='';const p=$('pw').value;
+ if(!saved){if(p!==$('pw2').value){$('err').textContent='الباسوردين مش زي بعض';return}salt=crypto.getRandomValues(new Uint8Array(16));key=await derive(p,salt);data={items:[],wed:''};await save()}
+ else try{salt=saved.salt;key=await derive(p,salt);data=await open_(saved,key)}catch(_){$('err').textContent='الباسورد غلط';return}
+ $('lf').reset();show()};
+$('imp0').onchange=async e=>{try{const v=await readFile(e.target.files[0]),k=await derive($('pw').value,v.salt),o=await open_(v,k);if(saved){$('err').textContent='فيه بيانات هنا بالفعل. افتحي الأول وبعدين ادمجي';return}salt=v.salt;key=k;data=o;await save();show()}catch(_){$('err').textContent='اكتبي الباسورد الصح وبعدين اختاري الملف تاني'}e.target.value=''};
+$('imp').onchange=async e=>{try{const v=await readFile(e.target.files[0]);let k=key;let o;try{o=await open_(v,k)}catch(_){const p=prompt('باسورد النسخة دي');o=await open_(v,await derive(p||'',v.salt))}merge(o);await save();show()}catch(_){alert('مقدرتش أفتح الملف')}e.target.value=''};
+$('exp').onclick=async()=>{const v=await seal(),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({salt:b64(v.salt),iv:b64(v.iv),ct:b64(v.ct)})]));a.download='our-memories.love';a.click()};
+$('add').onsubmit=async e=>{e.preventDefault();try{const f=$('f').files[0];data.items.push({id:crypto.randomUUID(),type:tab,t:$('t').value,d:$('d').value,n:$('n').value,img:f?await shrink(f):''});await save();$('add').reset();render()}catch(_){alert('الصورة دي مش مدعومة، جربي JPG أو PNG')}};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
+$('wed').onchange=()=>{data.wed=$('wed').value;save();render()};
+$('out').onclick=()=>location.reload();
+function idle(){clearTimeout(timer);timer=setTimeout(()=>location.reload(),300000)}
+['click','keydown','touchstart','input','scroll'].forEach(n=>addEventListener(n,()=>key&&data&&idle()));
+const r=indexedDB.open('hekayetna',1);r.onupgradeneeded=()=>r.result.createObjectStore('s');
+r.onsuccess=async()=>{db=r.result;saved=await idb('readonly',s=>s.get('v'));$('pw2').hidden=!!saved;$('pw2').required=!saved;$('hint').textContent=saved?'اكتبوا الباسورد':'أول مرة: اختاروا باسورد (٦ حروف على الأقل)'};
+if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
+</script></body></html>
